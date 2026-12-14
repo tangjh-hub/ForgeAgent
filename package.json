@@ -1,0 +1,26 @@
+{
+  "name": "forge-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/dcim/shift.mts",
+    "serve": "node --experimental-strip-types src/server/serve.mts",
+    "test": "node --experimental-strip-types evals/eval.mts && node --experimental-strip-types tests/http-test.mts && node --experimental-strip-types tests/accept.mts && npm run test:runtime && npm run test:advanced && npm run test:lab",
+    "inspect": "node --experimental-strip-types src/runtime/cli.mts",
+    "typecheck": "tsc --noEmit",
+    "test:runtime": "node --experimental-strip-types tests/runtime/accept.mts",
+    "test:advanced": "node --experimental-strip-types evals/advanced/all.mts",
+    "analyze": "node --experimental-strip-types src/dcim/analyze.mts",
+    "evaluate": "node --experimental-strip-types evals/report.mts",
+    "lab": "node --experimental-strip-types src/lab/cli.mts",
+    "test:lab": "node --experimental-strip-types tests/lab.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

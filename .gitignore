@@ -1,0 +1,12 @@
+.forge/
+node_modules/
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.jsonl
+INC-*.txt
+style.txt
+.DS_Store
